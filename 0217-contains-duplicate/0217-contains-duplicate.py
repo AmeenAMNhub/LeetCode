@@ -1,0 +1,13 @@
+# https://leetcode.com/problems/contains-duplicate/
+from typing import List
+
+
+class Solution:
+    def containsDuplicate(self, nums: List[int]) -> bool:
+        seen = set()
+        for num in nums:
+            # If it's already in the set, we found a repeat.
+            if num in seen:
+                return True
+            seen.add(num)
+        return False
